@@ -1,0 +1,7 @@
+{
+  "name": "DivisApp_24000343",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
