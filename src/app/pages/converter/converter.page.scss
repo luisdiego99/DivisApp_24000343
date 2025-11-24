@@ -1,0 +1,29 @@
+/* Fondo blanco en toda la pantalla */
+.main-content {
+  --background: #ffffff;
+}
+
+/* Centrado del contenido */
+.container {
+  margin: 20px;
+}
+
+/* Centrado del título */
+.app-title {
+  text-align: center;
+  color: #ffffff; 
+}
+
+/* Botón separado */
+.convert-btn {
+  margin-top: 20px;
+}
+
+/* Resultado estilizado */
+.result {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 20px;
+  color: #ffffff; 
+}
+

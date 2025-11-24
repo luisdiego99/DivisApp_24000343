@@ -1,0 +1,33 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title class="app-title">DivisApp_24000343</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="main-content">
+  <div class="container">
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Conversor USD → GTQ</ion-card-title>
+      </ion-card-header>
+
+      <ion-card-content>
+        <ion-item>
+          <ion-label position="floating">Cantidad en USD</ion-label>
+          <ion-input
+            type="number"
+            [(ngModel)]="usdAmount">
+          </ion-input>
+        </ion-item>
+
+        <ion-button expand="full" class="convert-btn" (click)="convert()">
+          Convertir
+        </ion-button>
+
+        <div *ngIf="gtqAmount !== null" class="result">
+          <p>Cantidad en GTQ: <strong>Q {{ gtqAmount }}</strong></p>
+        </div>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>
